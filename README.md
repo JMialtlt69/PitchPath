@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35843422/README.md)
 # Pitch Path: Group Guide
 
 A TypeScript music theory game for CS15L. This guide covers how to set it up, run it, and share your changes.
@@ -61,9 +60,10 @@ After the first push on a branch, plain `git push` is enough.
 ## 4. Before you push
 ```powershell
 cd pitch-path-source
+npm test
 npm run build
 ```
-This must finish with no errors. To update the Apache demo copy as well:
+Both must finish with no errors. To update the Apache demo copy as well:
 ```powershell
 Remove-Item -Recurse -Force ..\pitch-path
 Copy-Item -Recurse .\dist ..\pitch-path
